@@ -1,0 +1,6 @@
+﻿本课程项目包含第三方游戏的美术、音频等素材，相关权利归各自权利人所有。
+素材来源包括 Dome Keeper、Terraria、Dead Cells、Celeste、Rain World、
+The Binding of Isaac、Undertale、Danganronpa、Limbus Company 和 Lobotomy Corporation 等。
+本项目为非官方测试作品。请勿公开分发、单独提取素材再发布或用于商业用途。
+引擎与相关开源组件的许可见 Godot-LICENSE.txt。
+

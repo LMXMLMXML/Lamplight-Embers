@@ -1,0 +1,293 @@
+
+templer_transform.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hair/back hair
+  rotate: false
+  xy: 2, 127
+  size: 191, 314
+  orig: 191, 314
+  offset: 0, 0
+  index: -1
+back_hair/back hair_left_1
+  rotate: false
+  xy: 223, 14
+  size: 84, 126
+  orig: 84, 126
+  offset: 0, 0
+  index: -1
+back_hair/back hair_left_2
+  rotate: true
+  xy: 607, 413
+  size: 44, 110
+  orig: 44, 110
+  offset: 0, 0
+  index: -1
+back_hair/back hair_left_3
+  rotate: true
+  xy: 607, 366
+  size: 45, 94
+  orig: 45, 94
+  offset: 0, 0
+  index: -1
+back_hair/back hair_right_1
+  rotate: true
+  xy: 887, 380
+  size: 52, 72
+  orig: 52, 72
+  offset: 0, 0
+  index: -1
+back_hair/back hair_right_2
+  rotate: true
+  xy: 344, 116
+  size: 57, 74
+  orig: 57, 74
+  offset: 0, 0
+  index: -1
+back_hair/back hair_right_3
+  rotate: true
+  xy: 887, 434
+  size: 76, 110
+  orig: 76, 110
+  offset: 0, 0
+  index: -1
+back_hair/back hair_right_4
+  rotate: false
+  xy: 559, 355
+  size: 46, 114
+  orig: 46, 114
+  offset: 0, 0
+  index: -1
+body 2
+  rotate: true
+  xy: 768, 419
+  size: 91, 117
+  orig: 91, 117
+  offset: 0, 0
+  index: -1
+body 2_light1
+  rotate: false
+  xy: 344, 256
+  size: 25, 27
+  orig: 25, 27
+  offset: 0, 0
+  index: -1
+body 2_light2
+  rotate: false
+  xy: 309, 16
+  size: 18, 30
+  orig: 18, 30
+  offset: 0, 0
+  index: -1
+body 2_light3
+  rotate: true
+  xy: 96, 8
+  size: 27, 37
+  orig: 27, 37
+  offset: 0, 0
+  index: -1
+head/front hair
+  rotate: true
+  xy: 371, 314
+  size: 127, 91
+  orig: 127, 91
+  offset: 0, 0
+  index: -1
+head/head
+  rotate: false
+  xy: 464, 351
+  size: 93, 118
+  orig: 93, 118
+  offset: 0, 0
+  index: -1
+head/head_drop
+  rotate: false
+  xy: 999, 449
+  size: 15, 31
+  orig: 15, 31
+  offset: 0, 0
+  index: -1
+head/head_hair
+  rotate: false
+  xy: 195, 142
+  size: 147, 141
+  orig: 147, 141
+  offset: 0, 0
+  index: -1
+head/head_light
+  rotate: false
+  xy: 719, 427
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+head/head_light2
+  rotate: false
+  xy: 195, 132
+  size: 9, 8
+  orig: 9, 8
+  offset: 0, 0
+  index: -1
+head/open eyes_closed
+  rotate: false
+  xy: 464, 319
+  size: 92, 30
+  orig: 92, 30
+  offset: 0, 0
+  index: -1
+head/open eyes_half
+  rotate: false
+  xy: 2, 5
+  size: 92, 30
+  orig: 92, 30
+  offset: 0, 0
+  index: -1
+head/top hair
+  rotate: true
+  xy: 961, 378
+  size: 54, 50
+  orig: 54, 50
+  offset: 0, 0
+  index: -1
+head/top hair_light_1
+  rotate: false
+  xy: 450, 293
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+head/top hair_light_2
+  rotate: false
+  xy: 607, 459
+  size: 7, 10
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+l a
+  rotate: true
+  xy: 341, 49
+  size: 65, 69
+  orig: 65, 69
+  offset: 0, 0
+  index: -1
+l a 2
+  rotate: false
+  xy: 344, 175
+  size: 74, 66
+  orig: 74, 66
+  offset: 0, 0
+  index: -1
+l a 2_drop
+  rotate: false
+  xy: 999, 482
+  size: 19, 28
+  orig: 19, 28
+  offset: 0, 0
+  index: -1
+leg/leg_1
+  rotate: false
+  xy: 2, 443
+  size: 447, 67
+  orig: 447, 67
+  offset: 0, 0
+  index: -1
+leg/leg_2
+  rotate: true
+  xy: 371, 243
+  size: 69, 77
+  orig: 69, 77
+  offset: 0, 0
+  index: -1
+leg/leg_3
+  rotate: false
+  xy: 195, 285
+  size: 174, 156
+  orig: 174, 156
+  offset: 0, 0
+  index: -1
+leg/leg_4
+  rotate: false
+  xy: 451, 471
+  size: 163, 39
+  orig: 163, 39
+  offset: 0, 0
+  index: -1
+leg/leg_5
+  rotate: false
+  xy: 616, 459
+  size: 150, 51
+  orig: 150, 51
+  offset: 0, 0
+  index: -1
+leg/leg_6
+  rotate: false
+  xy: 2, 37
+  size: 158, 88
+  orig: 158, 88
+  offset: 0, 0
+  index: -1
+leg/leg_light_1
+  rotate: true
+  xy: 703, 367
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+leg/leg_light_2
+  rotate: false
+  xy: 703, 389
+  size: 16, 22
+  orig: 16, 22
+  offset: 0, 0
+  index: -1
+leg/leg_light_3
+  rotate: true
+  xy: 135, 8
+  size: 27, 16
+  orig: 27, 16
+  offset: 0, 0
+  index: -1
+open eyes
+  rotate: true
+  xy: 309, 48
+  size: 92, 30
+  orig: 92, 30
+  offset: 0, 0
+  index: -1
+open mouth
+  rotate: true
+  xy: 1016, 467
+  size: 13, 6
+  orig: 13, 6
+  offset: 0, 0
+  index: -1
+r a
+  rotate: false
+  xy: 420, 166
+  size: 31, 75
+  orig: 31, 75
+  offset: 0, 0
+  index: -1
+r a 2
+  rotate: false
+  xy: 162, 2
+  size: 59, 123
+  orig: 59, 123
+  offset: 0, 0
+  index: -1
+r a 2_drop
+  rotate: false
+  xy: 420, 122
+  size: 22, 42
+  orig: 22, 42
+  offset: 0, 0
+  index: -1
+smile 2
+  rotate: true
+  xy: 451, 443
+  size: 26, 9
+  orig: 26, 9
+  offset: 0, 0
+  index: -1
