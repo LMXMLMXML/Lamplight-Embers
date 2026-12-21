@@ -2,15 +2,31 @@
 
 你需要在七天内守住灯塔。潜入地下采矿，将矿物运回塔底升级装备，在敌袭前返回穹顶。每晚的最后一场战斗会迎来一名大罪首领。
 
-## GitHub 源码版
+## 下载与安装
 
-仓库不含 Engine 和 Windows 目录。请使用 Godot 4.8 标准版导入 Game/project.godot，按 F5 运行。也可以把编辑器放到 Engine/Godot.exe 后使用下方脚本。
+打开 [v1.0.0 发行页](https://github.com/LMXMLMXML/Lamplight-Embers/releases/tag/v1.0.0)，展开 **Assets**，按用途选择一个压缩包。若看到 404，请先确认登录的 GitHub 账号有仓库访问权限。
 
-## 在 Windows 上运行完整发行包
+### 直接游玩 · Windows 10 / 11 64 位
 
-1. 把压缩包完整解压到可写文件夹，保留 `Game` 和 `Engine` 目录。
-2. 双击根目录的 **`Run.cmd`**。它用随包附带的 Godot 4.8 直接运行源码，无需安装编辑器、Python 或 .NET SDK。
-3. 第一次运行时输入名字，确认后选择外观，按回车完成。进入主菜单后用左右键选择起始配件，按空格启程。
+1. 下载 [Lamplight-1.0.0-Win64.zip](https://github.com/LMXMLMXML/Lamplight-Embers/releases/download/v1.0.0/Lamplight-1.0.0-Win64.zip)（约 432 MB），无需另装 Godot。
+2. 右键点击 ZIP，选择「全部解压」，打开解压后的文件夹。
+3. 双击 **Lamplight.exe**。请保留同级的 **Runtime** 文件夹，单独移动启动程序会导致游戏无法启动。
+
+### 查看或修改源码 · 含 Godot 4.8
+
+下载 [Lamplight-1.0.0-Source.zip](https://github.com/LMXMLMXML/Lamplight-Embers/releases/download/v1.0.0/Lamplight-1.0.0-Source.zip)（约 433 MB）。完整解压后，双击 **Editor.cmd** 打开工程，或双击 **Run.cmd** 直接运行。
+
+GitHub 自动生成的 **Source code (zip)** 和 **Source code (tar.gz)** 不含引擎。使用这些文件时，请自行用 Godot 4.8 标准版导入 Game/project.godot，按 F5 运行。
+
+## 免责声明
+
+《灯火哨站 · 余烬》为非官方、非商业课程作品，与所引用游戏的开发商和发行商无隶属关系，也未获其官方背书。第三方美术、音频及商标归各自权利人所有。下载本项目不代表获得这些素材的使用或再分发许可。请勿转载发行包、提取素材再发布或用于商业用途。
+
+详见 [素材说明](素材说明.txt) 和 [Godot 许可及第三方声明](Godot-LICENSE.txt)。如有权属或署名问题，请通过 GitHub Issues 提供相关文件路径和来源信息，以便核查处理。请勿在公开留言中填写个人敏感信息。
+
+## 首次游玩
+
+第一次运行时输入名字，确认后选择外观，按回车完成。进入主菜单后用左右键选择起始配件，按空格启程。
 4. 如果想直接检查战斗，主菜单按 **F4**，选择「怪物演练」「波次挑战」或「七罪挑战」。按 F4 返回演练菜单，Esc 回到主菜单。
 
 建议使用 Windows 10 或 11 的 64 位版本、键盘和鼠标。项目使用 Godot 的兼容渲染器。按 F1 查看操作，F2 调整音量、字体和漫画闪光，F3 开关首日引导。更多玩法见 [游玩说明](游玩说明.txt)。
